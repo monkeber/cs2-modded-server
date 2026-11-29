@@ -4,8 +4,10 @@ services:
     container_name: cs2-modded-server
     env_file:
       - .env
+      - path: .user.env
+        required: false
     volumes:
-      - cs2-volume:/home/steam/
+      - /mnt/btrwdblack/Games/cs2_server_main_install:/home/steam/
       - type: bind
         source: ./custom_files
         target: /home/custom_files/
@@ -20,6 +22,3 @@ services:
     cpu_count: 2
     mem_limit: 3500m
     # command: tail -F anything
-
-volumes:
-  cs2-volume:
