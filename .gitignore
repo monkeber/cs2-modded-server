@@ -4,7 +4,6 @@
 /steamcmd/
 .env copy
 /.user.env
-/custom_files/*
 cs2
 tmp
 console.log
