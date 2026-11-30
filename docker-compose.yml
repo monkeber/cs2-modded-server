@@ -19,6 +19,8 @@ services:
       - "27015:27015/udp"
       - "27020:27020/tcp"
       - "27020:27020/udp"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     cpu_count: 2
     mem_limit: 3500m
     # command: tail -F anything

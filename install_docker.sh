@@ -216,4 +216,7 @@ sudo -u $user ./game/bin/linuxsteamrt64/cs2 \
     +sv_lan "$LAN" \
     +sv_password "$SERVER_PASSWORD" \
     +rcon_password "$RCON_PASSWORD" \
-    +exec "$EXEC"
+    +exec "$EXEC" \
+    +log on \
+    +logaddress_add_http "http://host.docker.internal:27500/log" \
+    +mp_logdetail 3
