@@ -433,6 +433,10 @@ Or to build yourself
 
 You can either Download this repo and extract it to where you want your server (i.e. C:\Server\cs2-modded-server) or use git and clone the repo `git clone https://github.com/kus/cs2-modded-server.git` and run your server from inside of it. This way you can simply git pull updates.
 
+- **Remove old image and container:**
+
+   `docker rm $(docker ps -a -q --filter "ancestor=cs2-modded-server:latest ")`
+
 - **Build docker image:**
 
    `docker build -t cs2-modded-server .`
